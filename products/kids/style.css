@@ -1,0 +1,3 @@
+:root{--bg:#fff9e8;--ink:#493014;--panel:#ffe096;--accent:#89521a;--button-ink:#fff}
+/* Product-specific styles. Safe to edit without changing other pages. */
+.art{border-radius:45% 55% 40% 60%;color:var(--ink)}.tile{border-style:dashed;border-width:2px}

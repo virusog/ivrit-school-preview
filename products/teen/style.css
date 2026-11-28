@@ -1,0 +1,3 @@
+:root{--bg:#fff2f8;--ink:#4a173e;--panel:#ffbbdf;--accent:#922264;--button-ink:#fff}
+/* Product-specific styles. Safe to edit without changing other pages. */
+.art{transform:rotate(-3deg);color:var(--ink)}h1{font-weight:900}
