@@ -27,3 +27,7 @@ h1,h2{font-weight:800;letter-spacing:-.055em}em{font-style:normal;font-weight:80
 .ticker .ticker-group{flex:none;justify-content:space-around;gap:34px;min-width:100vw;padding-right:34px}
 @keyframes ticker-left{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.ticker .ticker-track{animation:none;will-change:auto}}
+
+/* Main selection button fills the content width on every screen. */
+.hero .actions{flex-wrap:wrap;width:100%}
+.hero .actions>.button{width:100%;flex:0 0 100%;justify-content:center;min-width:0;white-space:normal;text-align:center}
