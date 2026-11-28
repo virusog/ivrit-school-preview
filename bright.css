@@ -21,3 +21,9 @@ h1,h2{font-weight:800;letter-spacing:-.055em}em{font-style:normal;font-weight:80
 /* Keep the greeting sticker clear of the text inside the supplied artwork. */
 .portrait-sticker{left:-14px;top:-27px;font-size:11px;padding:10px 13px}
 @media(max-width:760px){.hero-portrait{margin-top:24px}.portrait-sticker{left:-10px;top:-25px;font-size:11px}}
+
+/* Two identical groups create a seamless, steady leftward ribbon. */
+.ticker .ticker-track{width:max-content;justify-content:flex-start;gap:0;animation:ticker-left 35s linear infinite;will-change:transform}
+.ticker .ticker-group{flex:none;justify-content:space-around;gap:34px;min-width:100vw;padding-right:34px}
+@keyframes ticker-left{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker .ticker-track{animation:none;will-change:auto}}
