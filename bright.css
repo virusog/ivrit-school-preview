@@ -57,3 +57,5 @@ h1,h2{font-weight:800;letter-spacing:-.055em}em{font-style:normal;font-weight:80
 @media(max-width:360px){
  .school-board{top:11%;bottom:22%;left:28%;right:4%;line-height:1.05;gap:0}
 }
+
+.school-counter{display:inline-block;white-space:nowrap;font-variant-numeric:tabular-nums}
