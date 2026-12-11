@@ -3,3 +3,5 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker div{animation:none}[data-depth]{transform:none!important}}
 /* Leave room for the tilted strip's transformed corners. */
 .ticker{width:calc(100% - 12px);margin-inline:6px}
+
+.play{display:flex;align-items:center;justify-content:center;text-decoration:none}
