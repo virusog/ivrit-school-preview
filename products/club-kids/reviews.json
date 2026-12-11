@@ -1,0 +1,52 @@
+[
+  {
+    "src": "../../videos/reviews/review-01.mp4",
+    "poster": "../../videos/reviews/review-01.jpg",
+    "title": "Лена"
+  },
+  {
+    "src": "../../videos/reviews/review-02.mp4",
+    "poster": "../../videos/reviews/review-02.jpg",
+    "title": "Отзыв участника 2"
+  },
+  {
+    "src": "../../videos/reviews/review-03.mp4",
+    "poster": "../../videos/reviews/review-03.jpg",
+    "title": "Отзыв участника 3"
+  },
+  {
+    "src": "../../videos/reviews/review-04.mp4",
+    "poster": "../../videos/reviews/review-04.jpg",
+    "title": "Отзыв участника 4"
+  },
+  {
+    "src": "../../videos/reviews/review-05.mp4",
+    "poster": "../../videos/reviews/review-05.jpg",
+    "title": "Отзыв участника 5"
+  },
+  {
+    "src": "../../videos/reviews/review-06.mp4",
+    "poster": "../../videos/reviews/review-06.jpg",
+    "title": "Отзыв участника 6"
+  },
+  {
+    "src": "../../videos/reviews/review-07.mp4",
+    "poster": "../../videos/reviews/review-07.jpg",
+    "title": "Отзыв ученика 7"
+  },
+  {
+    "src": "../../videos/reviews/review-08.mp4",
+    "poster": "../../videos/reviews/review-08.jpg",
+    "title": "Отзыв о курсах песен и стихов"
+  },
+  {
+    "src": "../../videos/reviews/review-09.mp4",
+    "poster": "../../videos/reviews/review-09.jpg",
+    "title": "Отзыв ученика 9"
+  },
+  {
+    "src": "../../videos/reviews/review-10.mp4",
+    "poster": "../../videos/reviews/review-10.jpg",
+    "title": "Любовь — курс «Иврит Супер Скорость»"
+  }
+]
