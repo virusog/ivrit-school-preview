@@ -30,3 +30,8 @@
 @keyframes club-benefits-scroll{to{transform:translateX(-50%)}}
 @media(max-width:720px){.playful .hero{padding-block:24px 30px}.playful .section{padding-block:34px}.playful .ribbon{font-size:13px;padding-block:6px}}
 @media(prefers-reduced-motion:reduce){.ribbon-track{animation:none;width:auto}.ribbon-copy{min-width:0;white-space:normal}.ribbon-copy[aria-hidden],.ribbon-pause{display:none}}
+
+/* Soft outlines distinguish the weekday cards without changing the palette. */
+.playful .week-grid .day{border:2px solid #e6ce88}
+.playful .week-grid .day:nth-child(3n+2){border-color:#b4d8c7}
+.playful .week-grid .day:nth-child(3n){border-color:#e4b8c5}
