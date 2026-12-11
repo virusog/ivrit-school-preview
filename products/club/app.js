@@ -12,3 +12,19 @@ form.addEventListener('submit',event=>{
  const note=document.createElement('p');note.className='note';note.textContent='Откроется чат с черновиком. Проверьте его и отправьте сами.';
  result.replaceChildren(title,preview,link,note);link.focus();
 });
+
+// Real local Hebrew audio: no browser-voice dependency, no autoplay.
+let playingAudio=null;
+let playingButton=null;
+function resetAudio(){if(playingButton)playingButton.setAttribute('aria-pressed','false');playingButton=null;}
+document.querySelectorAll('[data-audio]').forEach(button=>{
+ button.setAttribute('aria-pressed','false');
+ button.addEventListener('click',async()=>{
+  if(playingAudio){playingAudio.pause();if(playingButton===button){resetAudio();playingAudio=null;return;}}
+  resetAudio();playingButton=button;button.setAttribute('aria-pressed','true');
+  playingAudio=new Audio(button.dataset.audio);
+  playingAudio.addEventListener('ended',resetAudio,{once:true});
+  playingAudio.addEventListener('error',()=>{resetAudio();document.querySelector('#audio-status').textContent='Не удалось загрузить озвучку. Попробуйте ещё раз.';},{once:true});
+  try{await playingAudio.play();}catch{resetAudio();document.querySelector('#audio-status').textContent='Не удалось включить звук. Попробуйте ещё раз.';}
+ });
+});
