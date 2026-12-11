@@ -17,3 +17,16 @@
 #materials .section-heading h2{font-size:clamp(26px,3.2vw,44px);line-height:1.2;max-width:25ch}
 
 .playful .club-name-inline{font-size:clamp(12px,1.7vw,23px);white-space:nowrap;margin-top:0}.playful .club-name-inline bdi{color:var(--blue);font-weight:500}.playful .club-name-inline small{font-size:13px;white-space:normal;margin-top:6px}@media(max-width:720px){.playful .club-name-inline{font-size:clamp(11px,3.5vw,23px)}}
+
+/* Compact single-line benefits ticker, scoped to this landing only. */
+.playful .hero{padding-block:36px 40px}
+.playful .section{padding-block:52px}
+.playful .ribbon{display:flex;gap:0;padding:8px 12px;font-size:14px;line-height:1.5;flex-wrap:nowrap;overflow:hidden}
+.ribbon-window{flex:1;min-width:0;overflow:hidden}
+.ribbon-track{display:flex;width:max-content;animation:club-benefits-scroll 36s linear infinite}
+.ribbon-copy{flex:none;min-width:100vw;white-space:nowrap;padding-right:12px}
+.ribbon-pause{flex:none;margin-left:10px;width:28px;height:28px;padding:0;border:1px solid currentColor;border-radius:50%;background:transparent;color:inherit;font-size:13px;cursor:pointer}
+.ribbon:hover .ribbon-track,.ribbon:focus-within .ribbon-track,.ribbon.is-paused .ribbon-track{animation-play-state:paused}
+@keyframes club-benefits-scroll{to{transform:translateX(-50%)}}
+@media(max-width:720px){.playful .hero{padding-block:24px 30px}.playful .section{padding-block:34px}.playful .ribbon{font-size:13px;padding-block:6px}}
+@media(prefers-reduced-motion:reduce){.ribbon-track{animation:none;width:auto}.ribbon-copy{min-width:0;white-space:normal}.ribbon-copy[aria-hidden],.ribbon-pause{display:none}}
