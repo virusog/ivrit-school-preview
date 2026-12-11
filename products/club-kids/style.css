@@ -35,3 +35,5 @@
 .playful .week-grid .day{border:2px solid #e6ce88}
 .playful .week-grid .day:nth-child(3n+2){border-color:#b4d8c7}
 .playful .week-grid .day:nth-child(3n){border-color:#e4b8c5}
+
+.playful .day-time{margin:14px 0 0;font-size:18px;font-weight:750;color:#43347d}.playful .day-time span{font-size:12px;font-weight:400;color:#514869}
