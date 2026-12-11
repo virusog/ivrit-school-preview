@@ -1,0 +1,13 @@
+/* Real owner-supplied photos; keep the playful palette, not tilted photos. */
+.playful .hero-visual{max-width:400px;padding:0;margin-inline:auto}
+.playful .hero-visual:before,.playful .floating-word,.playful .visual-number{display:none}
+.playful .portrait-frame{height:auto;border-radius:28px;background:transparent;transform:none;overflow:hidden}
+.playful .portrait-frame img{position:static;display:block;width:100%;height:auto;object-fit:contain;transform:none}
+.playful .hero-caption{margin:16px 0 0;padding:20px 24px;transform:none;box-shadow:none;border:0;border-radius:20px}
+.playful .about-images{padding:0}
+.playful .about-images img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;transform:none;border:0;border-radius:20px;box-shadow:none}
+/* Keep long text and prices comfortably readable. */
+.playful .intro,.playful .section-heading>p:last-child{color:#514869}
+.playful .material:nth-child(n),.playful .featured{transform:none}
+@media(max-width:720px){.playful .hero-visual{max-width:340px;padding:0}.playful .hero-caption strong{font-size:24px}.playful .about-images{order:0}.playful .about-images img{border-radius:16px}}
+@media(max-width:720px){.playful .hero{padding-top:24px}.playful .hero-visual{order:-1;max-width:260px}.playful .hero-caption{padding:14px 18px}.playful .hero-caption strong{font-size:21px}}
